@@ -2,6 +2,14 @@
 
 An OpenSSL encryption/decryption wrapper for files and folders using AES-256-CBC with PBKDF2.
 
+## ▶️ Example command
+
+Encrypt a file with AES‑256‑CBC, salt, and PBKDF2 (prompts for password):
+
+```cmd
+pts encrypt -i secret.txt --iter 10000
+```
+
 ## ✨ Features
 
 - Encrypt/decrypt files and folders (folders are archived before encryption)
